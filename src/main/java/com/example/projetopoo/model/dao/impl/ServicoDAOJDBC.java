@@ -4,7 +4,11 @@ import java.sql.*;
 import java.util.ArrayList;
 import java.util.List;
 
-public class ServiçoDAOJDBC {
+import com.example.projetopoo.model.dao.DB;
+import com.example.projetopoo.model.dao.DbException;
+import com.example.projetopoo.model.entities.Servico;
+
+public class ServicoDAOJDBC {
     public void inserir(Servico servico) {
         String sql = "INSERT INTO Servico (nome_servico, descricao, valor_base) VALUES (?, ?, ?)";
 
@@ -117,4 +121,4 @@ public class ServiçoDAOJDBC {
         return s;
     }
 }
-}
+
